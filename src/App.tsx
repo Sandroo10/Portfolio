@@ -14,13 +14,14 @@ import KinoxiiCaseStudy from './components/KinoxiiCaseStudy';
 import EvChargerCaseStudy from './components/EvChargerCaseStudy';
 import MarionetteCaseStudy from './components/MarionetteCaseStudy';
 import QaCaseStudy from './components/QaCaseStudy';
+import RiversideCaseStudy from './components/RiversideCaseStudy';
 import { qaStudies } from './data/qa-case-studies';
 
 function App() {
   const [route, setRoute] = useState(window.location.hash);
   const qaSlug = route.startsWith('#/projects/') ? route.slice(11) : '';
   const isQaStudy = Object.prototype.hasOwnProperty.call(qaStudies, qaSlug);
-  const isCaseStudy = isQaStudy || ['#/projects/genofit', '#/projects/kinoxii', '#/projects/evcarcharger', '#/projects/marionette'].includes(route);
+  const isCaseStudy = isQaStudy || ['#/projects/genofit', '#/projects/kinoxii', '#/projects/evcarcharger', '#/projects/marionette', '#/projects/riverside'].includes(route);
   useEffect(() => {
     const update = () => setRoute(window.location.hash);
     window.addEventListener('hashchange', update);
@@ -30,7 +31,7 @@ function App() {
   return (
     <ThemeProvider>
       <div className={`min-h-screen bg-background text-foreground transition-colors duration-300 ${isCaseStudy ? '' : 'overflow-x-hidden'}`}>
-        {isCaseStudy ? (isQaStudy ? <QaCaseStudy slug={qaSlug}/> : route === '#/projects/marionette' ? <MarionetteCaseStudy /> : route === '#/projects/evcarcharger' ? <EvChargerCaseStudy /> : route === '#/projects/kinoxii' ? <KinoxiiCaseStudy /> : <GenofitCaseStudy />) : <>
+        {isCaseStudy ? (route === '#/projects/riverside' ? <RiversideCaseStudy /> : isQaStudy ? <QaCaseStudy slug={qaSlug}/> : route === '#/projects/marionette' ? <MarionetteCaseStudy /> : route === '#/projects/evcarcharger' ? <EvChargerCaseStudy /> : route === '#/projects/kinoxii' ? <KinoxiiCaseStudy /> : <GenofitCaseStudy />) : <>
         <Header />
         <Hero />
         <About />

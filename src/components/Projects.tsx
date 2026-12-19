@@ -56,6 +56,7 @@ const Projects = () => {
               </div>
 
             )}  
+              {project.liveUrl === 'https://riversidepreschool.sk/' && <a href="#/projects/riverside" aria-label="Read Riverside case study" className="absolute inset-0 z-[1] focus-visible:outline-2 focus-visible:outline-blue-500" />}
               {Object.entries(qaStudies).filter(([,study]) => project.githubUrl === `https://github.com/${study.repo.includes('/') ? study.repo : `Sandroo10/${study.repo}`}`).map(([slug]) => <a key={slug} href={`#/projects/${slug}`} aria-label={`Read ${project.title} case study`} className="absolute inset-0 z-[1] focus-visible:outline-2 focus-visible:outline-blue-500" />)}
               <div className="h-48 relative shrink-0 overflow-hidden">
                 <img

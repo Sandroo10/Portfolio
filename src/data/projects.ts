@@ -15,6 +15,16 @@ export type Project = {
 
 export const projects: Project[] = [
     {
+      title: 'Riverside Preschool International',
+      description: 'Freelance full-stack delivery of a multilingual preschool website and separate staff portal, with tour requests, Supabase content management, Resend notifications, Turnstile protection and automated browser checks.',
+      image: '/images/riverside-logo.png',
+      imageFit: 'contain',
+      technologies: ['Next.js', 'TypeScript', 'Supabase', 'Resend', 'Playwright'],
+      categories: ['Frontend', 'Backend', 'QA'],
+      liveUrl: 'https://riversidepreschool.sk/',
+      isFeatured: true,
+    },
+    {
       title: 'GenOfIT',
       description: 'Freelance full-stack development for GenOfIT, A responsive platform for a QA training company, featuring course enrollment, an admin panel, Stripe payments, Supabase-backed content and order management, and automated emails, testing, and deployment.',
       image: '/images/genofit.png',

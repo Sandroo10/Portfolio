@@ -33,6 +33,13 @@ const educationData = [
 const workData = [
   {
     title: "Full-Stack Developer",
+    location: "Freelance - Riverside Preschool International",
+    date: "2026 Nov - 2026 Dec",
+    logo: "/images/riverside-logo.png",
+    logoAlt: "Riverside Preschool International logo",
+  },
+  {
+    title: "Full-Stack Developer",
     location: "Freelance - GenOfIT",
     date: "2026 Sep - 2026 Nov",
     logo: "/images/GenofitLogo.png",

@@ -73,3 +73,19 @@ botSections.find(s => s.id === 'bot-architecture')!.paragraphs = [
   '**Media and utilities:** `src/media/yt-dlp.js` discovers the executable, resolves metadata, and creates the downloader-to-FFmpeg pipeline. `src/utils/url.js` validates URLs and `src/utils/errors.js` separates diagnostic detail from user-facing messages. These modules keep media subprocess behavior out of command handlers.',
   '**Companion website:** The separate frontend repository uses `src/components/` for hero, commands, trailer, and calls to action; `src/components/compcss/` contains section style sidecars; `src/data/site.ts` centralizes site and invite configuration. `public/images/` and `public/videos/` contain presentation assets. The website deploys independently of the persistent voice service.',
 ];
+
+// Client case studies describe delivered capabilities at a public-facing level.
+genofitSections.find(s => s.id === 'integrations')!.paragraphs = [
+  '**Supabase:** Database and content services supporting the website, enrollment and administration.',
+  '**Stripe:** Online course payments with full and partial payment options.',
+  '**Resend and Turnstile:** Transactional communications and form abuse protection.',
+  '**Delivery:** Vercel hosting, automated checks with GitHub Actions and search visibility through Google Search Console.',
+];
+genofitSections.find(s => s.id === 'admin')!.paragraphs = ['**Administration:** Developed a staff interface for managing courses, content and customer orders.'];
+evSections.splice(evSections.findIndex(s => s.id === 'ev-architecture'), 1);
+evSections.find(s => s.id === 'ev-integrations')!.paragraphs = [
+  '**Bank of Georgia:** Integrated online checkout payments for the EV charging storefront.',
+  '**Supabase:** Authentication and database services supporting customer accounts and product information.',
+  '**Application services:** React Query for remote data, React Hook Form and Zod for validation, i18next for localization and automated order confirmation emails.',
+];
+evSections.find(s => s.id === 'ev-admin')!.paragraphs = ['Developed an administrative interface alongside the multilingual customer storefront.'];
