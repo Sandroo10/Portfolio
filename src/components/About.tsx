@@ -17,6 +17,7 @@ const certificates: Certificate[] = [
   { title: 'Automated Testing in JavaScript', issuer: 'EPAM', pdfSrc: '/certs/epam-automated-testing-javascript-cert.pdf', category: 'Automated Testing' },
   { title: 'Learn WebdriverIO', issuer: 'Codecademy', pdfSrc: '/certs/codecademy-webdriverio-cert.pdf', category: 'Automated Testing' },
   { title: 'Advanced Playwright', issuer: 'Test Automation University', pdfSrc: '/certs/tau-advanced-playwright-cert.pdf', category: 'Automated Testing' },
+  { title: 'Mobile Automation with Appium in JavaScript', issuer: 'Test Automation University', pdfSrc: '/certs/tau-appium-javascript-cert.pdf', category: 'Automated Testing' },
   { title: 'API Test Automation with Postman', issuer: 'Test Automation University', pdfSrc: '/certs/tau-postman-api-test-automation.pdf', category: 'Automated Testing' },
   { title: 'API Testing in JavaScript', issuer: 'Test Automation University', pdfSrc: '/certs/tau-api-testing-javascript-cert.pdf', category: 'Automated Testing' },
   { title: 'UI Automation with WebdriverIO v7', issuer: 'Test Automation University', pdfSrc: '/certs/tau-webdriverio-cert.pdf', category: 'Automated Testing' },
@@ -32,7 +33,7 @@ const About = () => {
     { icon: Code, value: '2+', label: 'Years Experience Frontend' },
     { icon: Users, value: '10+', label: 'Projects Completed' },
     { icon: Code, value: '1+', label: 'Years Experience QA Engineer' },
-    { icon: Award, value: '17', label: 'Professional Certifications', isCertificateCard: true }
+    { icon: Award, value: String(certificates.length), label: 'Professional Certifications', isCertificateCard: true }
   ];
   
   
